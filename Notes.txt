@@ -1,0 +1,11 @@
+Circular Dependency Injection
+---------------------------------
+
+3 Ways to resolved circular dependancy injection
+
+
+1) application.properties
+2) constructor based injection
+3) setter based injection
+
+spring.main.allow-circular-references=true
